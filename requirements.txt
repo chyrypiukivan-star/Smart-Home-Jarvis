@@ -1,3 +1,4 @@
 requests
 python-dotenv
 ollama
+python-telegram-bot==22.8
