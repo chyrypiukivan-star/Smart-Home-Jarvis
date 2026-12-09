@@ -31,7 +31,7 @@ STATUS_ENTITIES = {
     "Температура": "input_number.temperatura",
     "Вологість": "input_number.vologist",
     "Двері": "input_boolean.dveri",
-    "Датчик руху": "input_boolean.datchik_ruhu"
+    "Датчик руху": "input_boolean.datchik_rukhu"
 }
 
 
@@ -283,3 +283,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
